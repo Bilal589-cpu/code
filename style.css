@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 20px 40px;
+    font-family: sans-serif;
+}
+
+
+.header_item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+
+.main_item {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr; 
+    align-items: center;
+    column-gap: 40px;
+    margin-bottom: 60px;
+}
+
+
+.main_item h1 {
+    grid-row: 1 / 3;
+    line-height: 1.1;
+}
+
+
+.text_item {
+    color: red;
+    align-self: end;
+    margin-bottom: 20px;
+}
+
+button {
+    grid-column: 2;
+    align-self: start;
+    height: 40px;
+    width: 260px;
+    background-color: pink;
+    color: red;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+.footer_item {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer_item > div {
+    flex: 1;
+}
+
+.footer_item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; 
+    margin-bottom: 15px;
+}
+
+.footer_item h5 {
+    margin-top: 15px;
+}
+
+h6{
+    display: none;
+}
+
+
+@media (max-width: 650px) {
+    body {
+        padding: 20px;
+    }
+
+
+    .header_item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+
+    .main_item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .main_item h1 {
+        font-size: 42px !important; 
+    }
+
+    .text_item {
+        margin-right: 290px;
+    }
+
+
+    .footer_item {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 320px) {
+    body{
+        padding: 20px;
+    }
+
+    .menu{
+        display: none;
+    }
+    h6{
+        position: relative;
+        display: flex;
+        justify-content: flex-end;
+        bottom: 72px;
+        font-size: 20px;
+    }
+    .text_item{
+        font-size: 10px;
+        position: relative;
+        left: 105%;
+        width: 280px;
+    }
+}
